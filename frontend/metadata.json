@@ -1,0 +1,8 @@
+
+{
+  "name": "Serenity Flow - Mental Wellness Companion",
+  "description": "A calm, emotionally intelligent mental wellness app that adapts to your mood, focusing on micro-actions and gentle reflection without the pressure of streaks or gamification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
